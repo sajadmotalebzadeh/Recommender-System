@@ -1,0 +1,20 @@
+ Example API Usage (JSON POST)
+✅ /api/recommend/projects
+POST /api/recommend/projects
+{
+  "skills": "python django طراحی سایت"
+}
+
+✅ /api/recommend/freelancers
+POST /api/recommend/freelancers
+{
+  "skill": "flutter",
+  "detail": "اپلیکیشن موبایل فروشگاه"
+}
+
+
+✅ /api/categorize
+POST /api/categorize
+{
+  "detail": "طراحی وب سایت فروشگاهی با پنل مدیریت"
+}
